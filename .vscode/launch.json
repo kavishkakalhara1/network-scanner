@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Scanner GUI",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scanner_gui.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Run Scanner CLI",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/network_scanner.py",
+            "args": ["127.0.0.1", "--top-20"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

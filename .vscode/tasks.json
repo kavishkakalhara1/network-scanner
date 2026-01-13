@@ -1,0 +1,44 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Network Scanner",
+            "type": "shell",
+            "command": "${workspaceFolder}/build.bat",
+            "windows": {
+                "command": "${workspaceFolder}\\build.bat"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run GUI (Python)",
+            "type": "shell",
+            "command": "python",
+            "args": ["scanner_gui.py"],
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "Run CLI (Python)",
+            "type": "shell",
+            "command": "python",
+            "args": ["network_scanner.py", "--help"],
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        }
+    ]
+}
